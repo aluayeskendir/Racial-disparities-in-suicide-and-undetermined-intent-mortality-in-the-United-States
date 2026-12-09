@@ -38,15 +38,6 @@ Most of the work was preparing NVDRS: checking it against CDC numbers, cleaning 
 
 ## Sample
 
-| Step
-|---|---|
-| Suicide and undetermined-intent deaths in NVDRS, 2011–2021
-| Excluded: US territories, Florida, missing residence state
-| Excluded: missing or invalid ZIP code
-| Excluded: ZIP could not be matched to a ZCTA
-| Excluded: missing demographic information (age under 10 or unknown, sex unknown, race unknown)
-| Excluded: no matching ACS population
-| Excluded: Native Hawaiian/Other Pacific Islander and "other" race
 | **Analytic sample** | **307,088**
 
 ## Data
