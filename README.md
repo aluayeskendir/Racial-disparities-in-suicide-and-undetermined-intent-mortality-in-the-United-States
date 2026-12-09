@@ -57,7 +57,7 @@ To stay within the NVDRS data sharing agreement:
 - No individual-level information. Nothing here lists or describes individual deaths.
 - No case-level ZIP corrections. I corrected entry errors and USPS boundary changes record by record, and because each correction points to a specific death they sit in a private file. The method is described in `1_02_zip_to_zcta.do` and S1 Methods. Setting `apply_zip_fixes` to 0 in `00_master.do` runs the code without that file.
 - No small cells. The code suppresses rates based on fewer than 20 deaths, and no exported table reports a cell under 10.
-- No state-by-year NVDRS counts. Validation results are described in percentages and words only (`VALIDATION_NOTES.md`), because the RAD file is licensed for national analyses.
+- No state-by-year NVDRS counts. Validation results are described in percentages and words only (`VALIDATION_NOTES.md`).
 - No logs, outputs or file paths from the secure environment.
 
 ## Software
