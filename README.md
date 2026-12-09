@@ -62,7 +62,7 @@ To stay within the NVDRS data sharing agreement:
 
 ## Software
 
-Stata 19 for data preparation and analysis, built-in commands only. R 4.x for the figures, using tidyverse, ggplot2, forcats and cowplot, and for the ACS download, using tidycensus.
+Stata 19 for data preparation and analysis. R 4.5.2. for the figures, using tidyverse, ggplot2, forcats and cowplot, and for the ACS download, using tidycensus.
 
 ## Disclaimer
 
